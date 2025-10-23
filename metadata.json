@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Data Analyst",
+  "description": "An interactive web application that leverages the Gemini API for data analysis and machine learning. Upload a CSV file, select a target variable, and receive an AI-powered analysis of feature importance, data summaries, and predictive insights, all presented in a clean and intuitive interface.",
+  "requestFramePermissions": []
+}
